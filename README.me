@@ -1,0 +1,39 @@
+coco@coco-VMware-Virtual-Platform:~$ free -h
+               total       usado       libre  compartido   búf/caché  disponible
+Mem:           7,8Gi       1,4Gi       3,0Gi        22Mi       3,7Gi       6,4Gi
+Inter:         4,0Gi          0B       4,0Gi
+coco@coco-VMware-Virtual-Platform:~$ uname -a
+Linux coco-VMware-Virtual-Platform 7.0.0-22-generic #22-Ubuntu SMP PREEMPT_DYNAMIC Mon May 25 15:54:34 UTC 2026 x86_64 GNU/Linux
+coco@coco-VMware-Virtual-Platform:~$ df -h
+S.ficheros     Tamaño Usados  Disp Uso% Montado en
+tmpfs            1,6G   3,2M  1,6G   1% /run
+/dev/sda2         98G    12G   82G  13% /
+tmpfs            3,9G   4,0K  3,9G   1% /dev/shm
+none             1,0M      0  1,0M   0% /run/credentials/systemd-journald.service
+none             1,0M      0  1,0M   0% /run/credentials/systemd-resolved.service
+tmpfs            3,9G   8,0K  3,9G   1% /tmp
+tmpfs            796M   4,1M  792M   1% /run/user/1000
+/dev/sr0         108M   108M     0 100% /run/media/coco/CDROM
+/dev/sr1         6,1G   6,1G     0 100% /run/media/coco/Ubuntu 26.04 amd64
+coco@coco-VMware-Virtual-Platform:~$ pwd
+/home/coco
+coco@coco-VMware-Virtual-Platform:~$ whoami
+coco
+coco@coco-VMware-Virtual-Platform:~$ ip a
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: ens33: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 00:0c:29:99:7c:2c brd ff:ff:ff:ff:ff:ff
+    altname enp2s1
+    altname enx000c29997c2c
+    inet 192.168.89.129/24 brd 192.168.89.255 scope global dynamic noprefixroute ens33
+       valid_lft 905sec preferred_lft 905sec
+    inet6 fe80::20c:29ff:fe99:7c2c/64 scope link noprefixroute 
+       valid_lft forever preferred_lft forever
+
+
+
